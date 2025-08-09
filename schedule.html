@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule Boat/Trailer Move</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <!-- FullCalendar styles via CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css">
+</head>
+<body>
+  <!-- Global header -->
+  <header class="app-header">
+    <img src="assets/narrows_logo.png" alt="Narrows Marina logo" class="logo">
+    <h2>Narrows Marina Portal</h2>
+  </header>
+
+  <div class="container">
+    <h1>Boat/Trailer Schedule</h1>
+    <!-- Form to add a new schedule entry -->
+    <form id="schedule-form">
+      <label for="schedule-date">Date
+        <input type="date" id="schedule-date" required>
+      </label>
+      <label for="schedule-time">Time
+        <input type="time" id="schedule-time" required>
+      </label>
+      <label for="schedule-desc">Description
+        <input type="text" id="schedule-desc" placeholder="Purpose of move" required>
+      </label>
+      <label for="schedule-details">Boat/Trailer Details
+        <input type="text" id="schedule-details" placeholder="Boat/trailer identifier" required>
+      </label>
+      <button type="submit">Add Move</button>
+    </form>
+
+    <!-- Calendar view -->
+    <div id="calendar"></div>
+
+    <!-- List of scheduled moves -->
+    <ul id="schedule-list"></ul>
+
+    <a href="menu.html" class="back-link">Back to Menu</a>
+  </div>
+
+  <script src="common.js"></script>
+  <!-- FullCalendar script via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+  <script src="schedule.js"></script>
+</body>
+</html>
